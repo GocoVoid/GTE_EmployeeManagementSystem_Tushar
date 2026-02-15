@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Register | Employee Portal</title>
+        <style>
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+                font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            }
+
+            body {
+                background-color: #f4f7f6;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                color: #333;
+            }
+
+            .register {
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+                padding: 2.5rem;
+                border-radius: 12px;
+                width: 100%;
+                max-width: 400px;
+            }
+
+            h2 {
+                text-align: center;
+                color: #2c3e50;
+                margin-bottom: 1.5rem;
+            }
+
+            .subform {
+                margin-bottom: 1.2rem;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 0.5rem;
+                color: #7f8c8d;
+                font-size: 0.9rem;
+                font-weight: 600;
+            }
+
+            input {
+                width: 100%;
+                padding: 0.5rem;
+                border: 1px solid #ddd;
+                border-radius: 6px;
+                font-size: 1rem;
+                transition: border-color 0.3s;
+            }
+
+            .submit-button {
+                width: 100%;
+                padding: 0.8rem;
+                background-color: #27ae60; 
+                color: white;
+                border: none;
+                border-radius: 6px;
+                font-size: 1rem;
+                cursor: pointer;
+                transition: background 0.3s;
+                margin-top: 1rem;
+            }
+
+            .login-link {
+                margin-top: 1.5rem;
+                text-align: center;
+                font-size: 0.9rem;
+            }
+
+            .login-link a {
+                color: #27ae60;
+                text-decoration: none;
+                font-weight: 600;
+            }
+
+            .back-link {
+                display: block;
+                text-align: center;
+                margin-bottom: 1rem;
+                color: #95a5a6;
+                text-decoration: none;
+                font-size: 0.85rem;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="register">
+            <a href="/" class="back-link">← Back to Home</a>
+            <h2>Create Account</h2>
+            
+            <form action="/register" method="POST">
+                
+                <div class="subform">
+                    <label for="id">Employee ID</label>
+                    <input type="text" id="id" name="id" placeholder="Choose a unique ID" required>
+                </div>
+
+                <div class="subform">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="subform">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" placeholder="Enter your city" required>
+                </div>
+
+                <div class="subform">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" name="role" placeholder="Enter your role (Admin/Employee)" required>
+                </div>
+
+                <div class="subform">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+                </div>
+
+                <button type="submit" class="submit-button">Sign Up</button>
+            </form>
+
+            <div class="login-link">
+                <p>Already have an account? <a href="/login">Sign In</a></p>
+            </div>
+        </div>
+
+    </body>
+</html>
